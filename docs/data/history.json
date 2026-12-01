@@ -463,5 +463,23 @@
   "added": [],
   "removed": [],
   "baseline": false
+ },
+ {
+  "date": "2026-12-01",
+  "count": 146,
+  "added": [
+   {
+    "symbol": "506854",
+    "name": "Tanfac Industries Ltd"
+   }
+  ],
+  "removed": [
+   {
+    "symbol": "BUILDPRO",
+    "name": "Shankara Buildpro Ltd",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   }
+  ],
+  "baseline": false
  }
 ]
