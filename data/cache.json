@@ -16501,6 +16501,61 @@
     }
    ],
    "v": 2
+  },
+  "KRISHNADEF": {
+   "fetched": "2026-12-02",
+   "profit": [
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "net_profit": 413155000.0,
+     "revenue": 2447822000.0
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-03-31",
+     "net_profit": 221600000.0,
+     "revenue": 1948661000.0
+    }
+   ],
+   "ocf": [
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "ocf": 860459000.0
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-03-31",
+     "ocf": -113731000.0
+    }
+   ],
+   "de": 0.010636263955445919,
+   "years": [
+    {
+     "end": "2026-03-31",
+     "fy": "FY26",
+     "revenue": 2447822000.0,
+     "ebitda": 520271000.0,
+     "ebit": 479238000.0,
+     "net_profit": 413155000.0,
+     "equity": 1935266000.0,
+     "debt": 20584000.0,
+     "ocf": 860459000.0
+    },
+    {
+     "end": "2025-03-31",
+     "fy": "FY25",
+     "revenue": 1948661000.0,
+     "ebitda": 303125000.0,
+     "ebit": 276518000.0,
+     "net_profit": 221600000.0,
+     "equity": 1314695000.0,
+     "debt": 94497000.0,
+     "ocf": -113731000.0
+    }
+   ],
+   "v": 2
   }
  },
  "concalls": {
@@ -18275,6 +18330,19 @@
    "data": {
     "found": false
    }
+  },
+  "KRISHNADEF": {
+   "fetched": "2026-12-02",
+   "data": {
+    "found": true,
+    "quarter": "Q2",
+    "fiscal_year": "FY27",
+    "call_period_end": "2026-09-30",
+    "transcript_url": "https://nsearchives.nseindia.com/corporate/KRISHNA_03112026144555_Intimation_con_call_transcript_30102026_signed.pdf",
+    "takeaway": "The central signal is that Krishna Defence’s near-term performance is being driven more by faster execution and favourable product mix than by a rising headline order book. Q2 standalone revenue reached ₹753 million, while EBITDA margin reached a company-record 26.9%. Management expects most current orders to be completed in Q3, with some spillover into Q4, and believes 25%–26% EBITDA margin can be sustained if the product mix remains favourable.",
+    "tone": "-  Mixed, with confidence on near-term execution, margins and capacity, but caution on programme timing and developmental businesses.",
+    "stale": false
+   }
   }
  },
  "fundamentals": {
@@ -18309,7 +18377,7 @@
    "roce": 17.82
   },
   "GLASSWALL": {
-   "fetched": "2026-11-18",
+   "fetched": "2026-12-02",
    "roe": null,
    "roce": null
   },
@@ -19012,6 +19080,11 @@
    "fetched": "2026-11-27",
    "roe": null,
    "roce": null
+  },
+  "KRISHNADEF": {
+   "fetched": "2026-12-02",
+   "roe": 21.35,
+   "roce": 26.29
   }
  },
  "moats": {
@@ -20520,6 +20593,18 @@
    "fetched": "2026-11-24",
    "data": {
     "found": false
+   }
+  },
+  "KRISHNADEF": {
+   "fetched": "2026-12-02",
+   "data": {
+    "found": true,
+    "summary": "Specialized defense product development, certifications, and import substitution create high entry barriers.",
+    "points": [
+     "Pioneered critical defense products like bulb bars in partnership with DRDO, replacing prior imports from Russia and receiving national recognition.",
+     "Holds multiple mandatory certifications (e.g., Naval approved source, AS9100D, IRS, DNV, ABS, BV) for classified, high-precision defense components, acting as an entry barrier.",
+     "Supplies critical, indigenized defense items to Indian Navy shipyards, where products require extensive development and rigorous multi-stage inspections, implying high qualification hurdles."
+    ]
    }
   }
  }

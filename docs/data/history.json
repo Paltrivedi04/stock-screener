@@ -481,5 +481,21 @@
    }
   ],
   "baseline": false
+ },
+ {
+  "date": "2026-12-02",
+  "count": 148,
+  "added": [
+   {
+    "symbol": "KRISHNADEF",
+    "name": "Krishna Defence & Allied Industries Ltd."
+   },
+   {
+    "symbol": "BUILDPRO",
+    "name": "Shankara Buildpro Ltd"
+   }
+  ],
+  "removed": [],
+  "baseline": false
  }
 ]
