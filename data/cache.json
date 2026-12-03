@@ -15007,7 +15007,7 @@
    "v": 2
   },
   "WAAREEENER": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-03",
    "profit": [
     {
      "fy": "FY26",
@@ -15507,7 +15507,7 @@
    "v": 2
   },
   "TIMEX": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-03",
    "profit": [
     {
      "fy": "FY26",
@@ -15606,7 +15606,7 @@
    "v": 2
   },
   "ADVAIT": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-03",
    "profit": [
     {
      "fy": "FY26",
@@ -16151,7 +16151,7 @@
    "v": 2
   },
   "CFF": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-03",
    "profit": [
     {
      "fy": "FY26",
@@ -16164,6 +16164,18 @@
      "end": "2025-03-31",
      "net_profit": 238503000.0,
      "revenue": 1455605000.0
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-03-31",
+     "net_profit": 170877000.0,
+     "revenue": 1068591000.0
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-03-31",
+     "net_profit": 101359900.0,
+     "revenue": 706663240.0
     }
    ],
    "ocf": [
@@ -16176,6 +16188,16 @@
      "fy": "FY25",
      "end": "2025-03-31",
      "ocf": -32177000.0
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-03-31",
+     "ocf": -290419750.0
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-03-31",
+     "ocf": -123010390.0
     }
    ],
    "de": 0.07444489186322208,
@@ -16201,6 +16223,28 @@
      "equity": 1478390000.0,
      "debt": 211143000.0,
      "ocf": -32177000.0
+    },
+    {
+     "end": "2024-03-31",
+     "fy": "FY24",
+     "revenue": 1068591000.0,
+     "ebitda": 308914080.0,
+     "ebit": 264388080.0,
+     "net_profit": 170877000.0,
+     "equity": 1259361120.0,
+     "debt": 234789710.0,
+     "ocf": -290419750.0
+    },
+    {
+     "end": "2023-03-31",
+     "fy": "FY23",
+     "revenue": 706663240.0,
+     "ebitda": 184795760.0,
+     "ebit": 171600730.0,
+     "net_profit": 101359900.0,
+     "equity": 249892670.0,
+     "debt": 458951790.0,
+     "ocf": -123010390.0
     }
    ],
    "v": 2
@@ -16553,6 +16597,105 @@
      "equity": 1314695000.0,
      "debt": 94497000.0,
      "ocf": -113731000.0
+    }
+   ],
+   "v": 2
+  },
+  "NINSYS": {
+   "fetched": "2026-12-03",
+   "profit": [
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "net_profit": 320116000.0,
+     "revenue": 1701678000.0
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-03-31",
+     "net_profit": 263220000.0,
+     "revenue": 1398042000.0
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-03-31",
+     "net_profit": 155148000.0,
+     "revenue": 830460000.0
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-03-31",
+     "net_profit": 55506000.0,
+     "revenue": 322992000.0
+    }
+   ],
+   "ocf": [
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "ocf": 274149000.0
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-03-31",
+     "ocf": 237296000.0
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-03-31",
+     "ocf": 99069000.0
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-03-31",
+     "ocf": 77986000.0
+    }
+   ],
+   "de": 0.020607260452329475,
+   "years": [
+    {
+     "end": "2026-03-31",
+     "fy": "FY26",
+     "revenue": 1701678000.0,
+     "ebitda": 456538000.0,
+     "ebit": 431358000.0,
+     "net_profit": 320116000.0,
+     "equity": 916279000.0,
+     "debt": 18882000.0,
+     "ocf": 274149000.0
+    },
+    {
+     "end": "2025-03-31",
+     "fy": "FY25",
+     "revenue": 1398042000.0,
+     "ebitda": 373292000.0,
+     "ebit": 352640000.0,
+     "net_profit": 263220000.0,
+     "equity": 613463000.0,
+     "debt": 21099000.0,
+     "ocf": 237296000.0
+    },
+    {
+     "end": "2024-03-31",
+     "fy": "FY24",
+     "revenue": 830460000.0,
+     "ebitda": 215597000.0,
+     "ebit": 204638000.0,
+     "net_profit": 155148000.0,
+     "equity": 349592000.0,
+     "debt": 23553000.0,
+     "ocf": 99069000.0
+    },
+    {
+     "end": "2023-03-31",
+     "fy": "FY23",
+     "revenue": 322992000.0,
+     "ebitda": 79239200.0,
+     "ebit": 73862200.0,
+     "net_profit": 55506000.0,
+     "equity": 193658000.0,
+     "debt": 0.0,
+     "ocf": 77986000.0
     }
    ],
    "v": 2
@@ -18211,7 +18354,7 @@
    }
   },
   "WAAREEENER": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-03",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18269,7 +18412,7 @@
    }
   },
   "TIMEX": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-03",
    "data": {
     "found": false
    }
@@ -18342,6 +18485,12 @@
     "takeaway": "The central signal is that Krishna Defence’s near-term performance is being driven more by faster execution and favourable product mix than by a rising headline order book. Q2 standalone revenue reached ₹753 million, while EBITDA margin reached a company-record 26.9%. Management expects most current orders to be completed in Q3, with some spillover into Q4, and believes 25%–26% EBITDA margin can be sustained if the product mix remains favourable.",
     "tone": "-  Mixed, with confidence on near-term execution, margins and capacity, but caution on programme timing and developmental businesses.",
     "stale": false
+   }
+  },
+  "NINSYS": {
+   "fetched": "2026-12-03",
+   "data": {
+    "found": false
    }
   }
  },
@@ -19027,12 +19176,12 @@
    "roce": 26.35
   },
   "514318": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-03",
    "roe": 5.27,
    "roce": 6.34
   },
   "EDELALTS": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-03",
    "roe": null,
    "roce": null
   },
@@ -20604,6 +20753,18 @@
      "Pioneered critical defense products like bulb bars in partnership with DRDO, replacing prior imports from Russia and receiving national recognition.",
      "Holds multiple mandatory certifications (e.g., Naval approved source, AS9100D, IRS, DNV, ABS, BV) for classified, high-precision defense components, acting as an entry barrier.",
      "Supplies critical, indigenized defense items to Indian Navy shipyards, where products require extensive development and rigorous multi-stage inspections, implying high qualification hurdles."
+    ]
+   }
+  },
+  "NINSYS": {
+   "fetched": "2026-12-03",
+   "data": {
+    "found": true,
+    "summary": "Specialized market access and cultural expertise in non-English speaking regions.",
+    "points": [
+     "Operates in Nordic, Benelux, Germany, and Eastern Bloc countries with claimed high entry barriers for competitors.",
+     "Requires deep cultural understanding and engagement expertise to operate effectively in these non-English speaking markets.",
+     "This specialization provides an edge over typical IT service providers focused on English-speaking markets."
     ]
    }
   }

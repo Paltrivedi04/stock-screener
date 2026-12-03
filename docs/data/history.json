@@ -497,5 +497,23 @@
   ],
   "removed": [],
   "baseline": false
+ },
+ {
+  "date": "2026-12-03",
+  "count": 148,
+  "added": [
+   {
+    "symbol": "NINSYS",
+    "name": "NINtec Systems Ltd"
+   }
+  ],
+  "removed": [
+   {
+    "symbol": "539682",
+    "name": "Mobavenue Ai Tech Ltd",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   }
+  ],
+  "baseline": false
  }
 ]
