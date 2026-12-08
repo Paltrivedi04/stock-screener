@@ -13233,7 +13233,7 @@
    "v": 2
   },
   "EUROPRATIK": {
-   "fetched": "2026-11-06",
+   "fetched": "2026-12-09",
    "profit": [
     {
      "fy": "FY26",
@@ -14442,7 +14442,7 @@
    "v": 2
   },
   "526433": {
-   "fetched": "2026-10-30",
+   "fetched": "2026-12-09",
    "profit": [
     {
      "fy": "FY26",
@@ -14467,30 +14467,6 @@
      "end": "2023-03-31",
      "net_profit": 71450000.0,
      "revenue": 2204080000.0
-    },
-    {
-     "fy": "FY22",
-     "end": "2022-03-31",
-     "net_profit": 139010000.0,
-     "revenue": 1916730000.0
-    },
-    {
-     "fy": "FY21",
-     "end": "2021-03-31",
-     "net_profit": 86010000.0,
-     "revenue": 1373880000.0
-    },
-    {
-     "fy": "FY20",
-     "end": "2020-03-31",
-     "net_profit": 6927000.0,
-     "revenue": 920134000.0
-    },
-    {
-     "fy": "FY19",
-     "end": "2019-03-31",
-     "net_profit": 67070000.0,
-     "revenue": 880248000.0
     }
    ],
    "ocf": [
@@ -14513,11 +14489,6 @@
      "fy": "FY23",
      "end": "2023-03-31",
      "ocf": 202200000.0
-    },
-    {
-     "fy": "FY22",
-     "end": "2022-03-31",
-     "ocf": 139220000.0
     }
    ],
    "de": 0.36669163626889006,
@@ -14565,47 +14536,6 @@
      "equity": 690610000.0,
      "debt": 609530000.0,
      "ocf": 202200000.0
-    },
-    {
-     "end": "2022-03-31",
-     "fy": "FY22",
-     "revenue": 1916730000.0,
-     "ebitda": 210280000.0,
-     "ebit": 165860000.0,
-     "net_profit": 139010000.0,
-     "equity": 654660000.0,
-     "debt": 451420000.0,
-     "ocf": 139220000.0
-    },
-    {
-     "end": "2021-03-31",
-     "fy": "FY21",
-     "revenue": 1373880000.0,
-     "ebitda": 168950000.0,
-     "ebit": 133260000.0,
-     "net_profit": 86010000.0,
-     "equity": 572510000.0,
-     "debt": 291680000.0
-    },
-    {
-     "end": "2020-03-31",
-     "fy": "FY20",
-     "revenue": 920134000.0,
-     "ebitda": 23590000.0,
-     "ebit": -5861000.0,
-     "net_profit": 6927000.0,
-     "equity": 507467000.0,
-     "debt": 199020000.0
-    },
-    {
-     "end": "2019-03-31",
-     "fy": "FY19",
-     "revenue": 880248000.0,
-     "ebitda": 54568000.0,
-     "ebit": 42482000.0,
-     "net_profit": 67070000.0,
-     "equity": 520491000.0,
-     "debt": 147044000.0
     }
    ],
    "v": 2
@@ -15953,7 +15883,7 @@
    "v": 2
   },
   "MENONBE": {
-   "fetched": "2026-11-13",
+   "fetched": "2026-12-09",
    "profit": [
     {
      "fy": "FY26",
@@ -18164,16 +18094,16 @@
    }
   },
   "EUROPRATIK": {
-   "fetched": "2026-11-06",
+   "fetched": "2026-12-09",
    "data": {
     "found": true,
-    "quarter": "Q3",
-    "fiscal_year": "FY26",
-    "call_period_end": "2025-12-31",
-    "transcript_url": null,
-    "takeaway": "The single most important signal from this concall is the tension between reported 7% Q3 top-line growth and management's assertion of structural 40%+ EBITDA margins and a 25%+ Q4 recovery. Euro Pratik's Q3 was disrupted by two compounding external events — a Q1 FY26 warehouse fire and GRAP 4 construction bans in North India (which suppressed an estimated 8–10% of total sales in Q3) — creating an artificially depressed H1/Q3 base. Management characterises North India lost sales as \"postponed\" to Q4, and the full consolidation of URO Veneer World from Q4 onwards provides an additional inorganic top-line boost.",
-    "tone": "-  Confident, with selective caution — Management projected optimism on margins and Q4 recovery, but exercised restraint when pressed for precise numbers on sta",
-    "stale": true
+    "quarter": "Q2",
+    "fiscal_year": "FY27",
+    "call_period_end": "2026-09-30",
+    "transcript_url": "https://nsearchives.nseindia.com/corporate/EUROPRATIK2025_12112026225620_Transcript_Disclosure.pdf",
+    "takeaway": "The central signal is Euro Pratik’s shift from an asset-light, import-dependent decorative-surfaces distributor towards a more integrated platform with domestic manufacturing, institutional sales, exports and broader product coverage. Drashti is strategically important because it adds laminates and veneers, current capacity headroom, approximately 1,80,000 square feet of surplus FSI and potential peak turnover of ₹180 crore from existing capacity. However, it does not immediately solve Euro Pratik’s dependence on third-party wall-panel manufacturing, and Drashti’s current 16%-17% EBITDA margin remains below the core business’s stated 36%.",
+    "tone": "-  Confident, with caution around external cost pressures and manufacturing execution.",
+    "stale": false
    }
   },
   "544037": {
@@ -18278,7 +18208,7 @@
    }
   },
   "526433": {
-   "fetched": "2026-10-27",
+   "fetched": "2026-12-09",
    "data": {
     "found": false
    }
@@ -18477,7 +18407,7 @@
    }
   },
   "MENONBE": {
-   "fetched": "2026-11-13",
+   "fetched": "2026-12-09",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18597,7 +18527,7 @@
    "roce": null
   },
   "EUROPRATIK": {
-   "fetched": "2026-11-06",
+   "fetched": "2026-12-09",
    "roe": 24.87,
    "roce": 32.11
   },
@@ -18962,7 +18892,7 @@
    "roce": 35.47
   },
   "526433": {
-   "fetched": "2026-10-27",
+   "fetched": "2026-12-09",
    "roe": 19.79,
    "roce": 24.12
   },
@@ -19137,7 +19067,7 @@
    "roce": null
   },
   "INDOMIM": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-09",
    "roe": null,
    "roce": null
   },
@@ -19197,7 +19127,7 @@
    "roce": null
   },
   "FUSIONCX": {
-   "fetched": "2026-11-25",
+   "fetched": "2026-12-09",
    "roe": null,
    "roce": null
   },

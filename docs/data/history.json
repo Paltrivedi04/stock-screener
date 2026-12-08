@@ -540,5 +540,31 @@
   ],
   "removed": [],
   "baseline": false
+ },
+ {
+  "date": "2026-12-09",
+  "count": 150,
+  "added": [
+   {
+    "symbol": "MENONBE",
+    "name": "Menon Bearings Limited"
+   },
+   {
+    "symbol": "EUROPRATIK",
+    "name": "Euro Pratik Sales Ltd"
+   },
+   {
+    "symbol": "526433",
+    "name": "Asm Technologies Ltd"
+   }
+  ],
+  "removed": [
+   {
+    "symbol": "WAAREEENER",
+    "name": "Waaree Energies Ltd",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   }
+  ],
+  "baseline": false
  }
 ]
