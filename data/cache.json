@@ -13046,7 +13046,7 @@
    "v": 2
   },
   "543920": {
-   "fetched": "2026-11-13",
+   "fetched": "2026-12-08",
    "profit": [
     {
      "fy": "FY26",
@@ -15705,7 +15705,7 @@
    "v": 2
   },
   "CNL": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-08",
    "profit": [
     {
      "fy": "FY26",
@@ -15788,7 +15788,7 @@
    "v": 2
   },
   "505504": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "profit": [
     {
      "fy": "FY26",
@@ -16250,7 +16250,7 @@
    "v": 2
   },
   "HAWKINCOOK": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "profit": [
     {
      "fy": "FY26",
@@ -16349,7 +16349,7 @@
    "v": 2
   },
   "MODINSU": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "profit": [
     {
      "fy": "FY26",
@@ -16448,7 +16448,7 @@
    "v": 2
   },
   "517320": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "profit": [
     {
      "fy": "FY26",
@@ -16699,11 +16699,44 @@
     }
    ],
    "v": 2
+  },
+  "524632": {
+   "fetched": "2026-12-08",
+   "profit": [
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "net_profit": 220585000.0,
+     "revenue": 567274000.0
+    }
+   ],
+   "ocf": [
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "ocf": 39313000.0
+    }
+   ],
+   "de": 0.055865952876492785,
+   "years": [
+    {
+     "end": "2026-03-31",
+     "fy": "FY26",
+     "revenue": 567274000.0,
+     "ebitda": 287378000.0,
+     "ebit": 252951000.0,
+     "net_profit": 220585000.0,
+     "equity": 898490000.0,
+     "debt": 50195000.0,
+     "ocf": 39313000.0
+    }
+   ],
+   "v": 2
   }
  },
  "concalls": {
   "IKS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -16716,7 +16749,7 @@
    }
   },
   "IGIL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16729,7 +16762,7 @@
    }
   },
   "TIPSMUSIC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16742,7 +16775,7 @@
    }
   },
   "BLS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16755,7 +16788,7 @@
    }
   },
   "WAAREERTL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16768,13 +16801,13 @@
    }
   },
   "SANDUMA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "GOKULAGRO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16787,13 +16820,13 @@
    }
   },
   "INDOTECH": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "CRIZAC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16806,7 +16839,7 @@
    }
   },
   "INOXINDIA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16819,7 +16852,7 @@
    }
   },
   "ECLERX": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -16832,7 +16865,7 @@
    }
   },
   "ELGIEQUIP": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -16845,7 +16878,7 @@
    }
   },
   "CAMS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -16858,7 +16891,7 @@
    }
   },
   "EMAMILTD": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16871,19 +16904,19 @@
    }
   },
   "BAYERCROP": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "THANGAMAYL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "TRITURBINE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16896,7 +16929,7 @@
    }
   },
   "CHAMBLFERT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -16909,13 +16942,13 @@
    }
   },
   "ASTRAZEN": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "ENGINERSIN": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16928,7 +16961,7 @@
    }
   },
   "SHAILY": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -16941,7 +16974,7 @@
    }
   },
   "ACE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16954,13 +16987,13 @@
    }
   },
   "INGERRAND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "SHREEJISPG": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
@@ -16979,7 +17012,7 @@
    }
   },
   "PRIVISCL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -16992,7 +17025,7 @@
    }
   },
   "DOMS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17005,7 +17038,7 @@
    }
   },
   "MANYAVAR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17018,7 +17051,7 @@
    }
   },
   "GODREJAGRO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17031,7 +17064,7 @@
    }
   },
   "PGIL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17044,7 +17077,7 @@
    }
   },
   "MANORAMA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17057,7 +17090,7 @@
    }
   },
   "ASKAUTOLTD": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17070,7 +17103,7 @@
    }
   },
   "QPOWER": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17083,26 +17116,26 @@
    }
   },
   "AVANTIFEED": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
     "fiscal_year": "FY27",
     "call_period_end": "2026-09-30",
-    "transcript_url": "https://avantifeeds.com/v2/wp-content/uploads/2026/11/AFL-Q2-FY-2026-27-Investors-Conference-Call.mp3",
-    "takeaway": "The central signal is that Avanti’s near-term earnings remain dominated by an exceptional feed-cost squeeze rather than weak farmer economics. Fish meal, soybean meal and wheat flour have risen sharply, while management does not expect a major reduction during the rest of FY27. The October feed-price increase of ₹8 offers partial relief, but management explicitly declined to guide whether feed profitability would reach ₹5/kg, ₹3/kg or ₹2/kg. Encouragingly, farm-gate shrimp prices remain comfortable, farmers resumed stocking in November, and management expects better feed consumption in Q4 than in a normal seasonal pattern.",
+    "transcript_url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_23112026181229_AFL_Transcript_SE_-_Q2_FY_27.pdf",
+    "takeaway": "The central signal is that Avanti’s feed business is experiencing a severe input-cost squeeze even as underlying farmer economics and feed demand remain viable. Feed PBT fell to ₹86 crore in Q2 FY27 from ₹180 crore in Q2 FY26, while management described the company as being at the “lowest margin now.” The additional ₹8 feed-price increase in October offers some support, but management explicitly declined to guide EBITDA per kg because fish meal, soybean meal and seasonality remain volatile. Near-term volume conditions may improve: farmers restarted stocking in November after cyclone-related early harvesting, potentially extending consumption into Q4.",
     "tone": "-  Cautious",
     "stale": false
    }
   },
   "KENNAMET": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "BLUEJET": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17115,7 +17148,7 @@
    }
   },
   "SMLMAH": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -17128,31 +17161,31 @@
    }
   },
   "BANCOINDIA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "PGHL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "ESABINDIA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "RPEL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "PRICOLLTD": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17165,19 +17198,19 @@
    }
   },
   "GPPL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "KOVAI": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "SANOFICONR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q3",
@@ -17190,7 +17223,7 @@
    }
   },
   "KIRLPNU": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17203,13 +17236,13 @@
    }
   },
   "PRECWIRE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "THYROCARE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17222,7 +17255,7 @@
    }
   },
   "TANLA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -17235,7 +17268,7 @@
    }
   },
   "SKFINDIA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17248,7 +17281,7 @@
    }
   },
   "JYOTHYLAB": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17261,7 +17294,7 @@
    }
   },
   "SONATSOFTW": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17274,7 +17307,7 @@
    }
   },
   "SANOFI": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17287,7 +17320,7 @@
    }
   },
   "SJS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17300,7 +17333,7 @@
    }
   },
   "SHARDACROP": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17313,7 +17346,7 @@
    }
   },
   "REDTAPE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17326,7 +17359,7 @@
    }
   },
   "BAJAJCON": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17339,7 +17372,7 @@
    }
   },
   "SBCL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17352,13 +17385,13 @@
    }
   },
   "ITDC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "STYLAMIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17371,13 +17404,13 @@
    }
   },
   "JAMNAAUTO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "GULFOILLUB": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17390,7 +17423,7 @@
    }
   },
   "VADILALIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
@@ -17409,7 +17442,7 @@
    }
   },
   "SHARDAMOTR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17422,7 +17455,7 @@
    }
   },
   "FIEMIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17435,7 +17468,7 @@
    }
   },
   "RPGLIFE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -17448,7 +17481,7 @@
    }
   },
   "MSTCLTD": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17461,13 +17494,13 @@
    }
   },
   "SWARAJENG": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "GVPIL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17480,7 +17513,7 @@
    }
   },
   "MPSLTD": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17506,7 +17539,7 @@
    }
   },
   "STEELCAS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17519,13 +17552,13 @@
    }
   },
   "VSTIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "UNIPARTS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17544,13 +17577,13 @@
    }
   },
   "INDRAMEDCO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "WEBELSOLAR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17563,7 +17596,7 @@
    }
   },
   "CARRARO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17576,13 +17609,13 @@
    }
   },
   "JUBLCPL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "DDEVPLSTIK": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17595,13 +17628,13 @@
    }
   },
   "MARSONS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "HEXT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17614,13 +17647,13 @@
    }
   },
   "3MINDIA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "EMCURE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17633,7 +17666,7 @@
    }
   },
   "LALPATHLAB": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17646,13 +17679,13 @@
    }
   },
   "GODFRYPHLP": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "NETWEB": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17665,7 +17698,7 @@
    }
   },
   "RRKABEL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17678,7 +17711,7 @@
    }
   },
   "SCHNEIDER": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17691,7 +17724,7 @@
    }
   },
   "ACUTAAS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17704,7 +17737,7 @@
    }
   },
   "HATSUN": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -17717,7 +17750,7 @@
    }
   },
   "NEULANDLAB": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17730,7 +17763,7 @@
    }
   },
   "GILLETTE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17743,7 +17776,7 @@
    }
   },
   "TATAELXSI": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17756,7 +17789,7 @@
    }
   },
   "MSUMI": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17769,13 +17802,13 @@
    }
   },
   "FORCEMOT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "TDPOWERSYS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17788,7 +17821,7 @@
    }
   },
   "PGHH": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -17801,13 +17834,13 @@
    }
   },
   "HBLENGINE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "GABRIEL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17820,7 +17853,7 @@
    }
   },
   "CHENNPETRO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -17833,7 +17866,7 @@
    }
   },
   "CEMPRO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17846,7 +17879,7 @@
    }
   },
   "NBCC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17859,7 +17892,7 @@
    }
   },
   "CASTROLIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17872,7 +17905,7 @@
    }
   },
   "APARINDS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17885,7 +17918,7 @@
    }
   },
   "NMDC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -17898,7 +17931,7 @@
    }
   },
   "APLAPOLLO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17911,7 +17944,7 @@
    }
   },
   "RADICO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17924,7 +17957,7 @@
    }
   },
   "NATIONALUM": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17937,7 +17970,7 @@
    }
   },
   "SCHAEFFLER": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17950,7 +17983,7 @@
    }
   },
   "SUZLON": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17963,13 +17996,20 @@
    }
   },
   "ABBOTINDIA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
-    "found": false
+    "found": true,
+    "quarter": "Q2",
+    "fiscal_year": "FY27",
+    "call_period_end": "2026-09-30",
+    "transcript_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ee974c47-4c23-4e42-99c2-50765747da48.pdf",
+    "takeaway": "The most important signal is that management views Abbott India’s recent below-market consolidated growth as a portfolio-transition issue concentrated in the Novo Nordisk partnership, rather than deterioration in Abbott-owned brands. The discontinued Mixtard Penfill SKUs, Rybelsus’ loss of exclusivity and migration towards newer insulin generations created the slowdown, while management said planned discontinuations have already occurred and Q2 FY27 returned to double-digit growth. Simultaneously, Abbott-owned therapies largely remained at or above their representative markets, with visible momentum in Gastro, Duphaston, vaccines and emerging brands such as Arachitol and Ganaton.",
+    "tone": "-  Mixed, leaning confident. Kartik Rajendran was highly confident about Abbott-owned brands, category-expansion opportunities and long-term fundamentals, but c",
+    "stale": false
    }
   },
   "CPPLUS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -17982,7 +18022,7 @@
    }
   },
   "COLPAL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -17995,7 +18035,7 @@
    }
   },
   "ANTHEM": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18008,13 +18048,13 @@
    }
   },
   "CUPID": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "HINDCOPPER": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18027,7 +18067,7 @@
    }
   },
   "GLAXO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18040,13 +18080,13 @@
    }
   },
   "AJANTPHARM": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "PREMIERENE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18059,7 +18099,7 @@
    }
   },
   "PAGEIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18072,7 +18112,7 @@
    }
   },
   "LTTS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18085,7 +18125,7 @@
    }
   },
   "IRCTC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -18137,19 +18177,19 @@
    }
   },
   "544037": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "524520": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "SHUKRAPHAR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
@@ -18174,7 +18214,7 @@
    }
   },
   "KMCSHIL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
@@ -18186,7 +18226,7 @@
    }
   },
   "JSLL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18199,7 +18239,7 @@
    }
   },
   "VMARCIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18212,7 +18252,7 @@
    }
   },
   "544224": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q1",
@@ -18244,7 +18284,7 @@
    }
   },
   "SEDEMAC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18257,13 +18297,13 @@
    }
   },
   "CMPDI": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "ATLANTAELE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18276,7 +18316,7 @@
    }
   },
   "CORONA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18289,7 +18329,7 @@
    }
   },
   "SUDEEPPHRM": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18302,7 +18342,7 @@
    }
   },
   "EMMVEE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18315,7 +18355,7 @@
    }
   },
   "TENNIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18328,7 +18368,7 @@
    }
   },
   "TRAVELFOOD": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18341,7 +18381,7 @@
    }
   },
   "RUBICON": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18463,13 +18503,13 @@
    }
   },
   "HAWKINCOOK": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
   },
   "MODINSU": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "data": {
     "found": false
    }
@@ -18492,11 +18532,17 @@
    "data": {
     "found": false
    }
+  },
+  "524632": {
+   "fetched": "2026-12-08",
+   "data": {
+    "found": false
+   }
   }
  },
  "fundamentals": {
   "515008": {
-   "fetched": "2026-11-11",
+   "fetched": "2026-12-08",
    "roe": 14.69,
    "roce": 16.97
   },
@@ -18506,7 +18552,7 @@
    "roce": 4.56
   },
   "543920": {
-   "fetched": "2026-11-10",
+   "fetched": "2026-12-08",
    "roe": 26.51,
    "roce": 34.87
   },
@@ -18516,12 +18562,12 @@
    "roce": 18.57
   },
   "SAIPARENT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 2.91,
    "roce": 3.57
   },
   "OBSCP": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 15.71,
    "roce": 17.82
   },
@@ -18561,12 +18607,12 @@
    "roce": null
   },
   "KNACK": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "MVELECTRO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
@@ -18576,12 +18622,12 @@
    "roce": 53.48
   },
   "EPACKPEB": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 12.61,
    "roce": 19.0
   },
   "FREDUN": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 15.76,
    "roce": 28.94
   },
@@ -18591,17 +18637,17 @@
    "roce": 32.13
   },
   "524520": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 22.21,
    "roce": 24.64
   },
   "544563": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "AEROPLANE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 11.18,
    "roce": 24.05
   },
@@ -18611,32 +18657,32 @@
    "roce": 5.21
   },
   "SHRINGARMS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 17.04,
    "roce": 23.25
   },
   "VARMORA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "SHUKRAPHAR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 34.84,
    "roce": 48.81
   },
   "511144": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 20.45,
    "roce": 27.66
   },
   "OSWALPUMPS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 22.36,
    "roce": 29.8
   },
   "MONOLITH": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 17.62,
    "roce": 23.9
   },
@@ -18661,37 +18707,37 @@
    "roce": null
   },
   "543619": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 35.78,
    "roce": 50.89
   },
   "KMCSHIL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 26.5,
    "roce": 28.88
   },
   "STEAMHOUSE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "AIMTRON": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 19.6,
    "roce": 21.28
   },
   "GSPLTRANS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "PACEDIGITK": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 13.48,
    "roce": 16.51
   },
   "501261": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 4.88,
    "roce": 7.04
   },
@@ -18701,197 +18747,197 @@
    "roce": 42.56
   },
   "LASERPOWER": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "AONESTEELS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "LUMINO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "MIDWESTLTD": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 10.89,
    "roce": 13.72
   },
   "LCCPROJECT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "543542": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 12.04,
    "roce": 16.63
   },
   "TRUALT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 6.31,
    "roce": 10.77
   },
   "RUNWALENTR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "CMLL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "544310": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "SSRETAIL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "SAATVIKGL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 26.25,
    "roce": 30.83
   },
   "CMRGREEN": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 13.87,
    "roce": 20.06
   },
   "JSLL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 47.5,
    "roce": 54.5
   },
   "WAKEFIT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 16.71,
    "roce": 8.95
   },
   "TEMPSENS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "VMARCIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 34.56,
    "roce": 44.29
   },
   "ORIENTCABL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "PERNIASPOP": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "544224": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 26.69,
    "roce": 24.4
   },
   "PRASOLCHEM": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "HEGAM": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 7.54,
    "roce": 7.23
   },
   "CAPILLARY": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 5.12,
    "roce": 5.43
   },
   "RAYMONDREL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 19.43,
    "roce": 20.37
   },
   "LCL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "HEROMOTORS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "NEPHROPLUS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 6.88,
    "roce": 13.73
   },
   "KUSUMGAR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "TRANSRAILL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 17.69,
    "roce": 31.93
   },
   "RENTOMOJO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "LEAPIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "TRIVENIPT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "ELEVATE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "POWERICA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 13.42,
    "roce": 11.18
   },
   "IXIGO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 3.52,
    "roce": 4.82
   },
   "CORDELIA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "KSHINTL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 13.63,
    "roce": 22.46
   },
   "KANOHAR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "SYMBIOTEC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
@@ -18901,17 +18947,17 @@
    "roce": 25.38
   },
   "OMNI": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 11.68,
    "roce": 18.34
   },
   "PARKHOSPS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 12.77,
    "roce": 18.1
   },
   "JAINREC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 22.25,
    "roce": 35.47
   },
@@ -18921,37 +18967,37 @@
    "roce": 24.12
   },
   "WEWORK": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 24.98,
    "roce": 12.29
   },
   "SHIPROCKET": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "KWIL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": -54.86,
    "roce": -34.84
   },
   "BHARATCOAL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 2.22,
    "roce": 3.13
   },
   "CLEANMAX": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 2.03,
    "roce": 5.09
   },
   "SEDEMAC": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 23.06,
    "roce": 30.95
   },
   "CMPDI": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 26.86,
    "roce": 34.59
   },
@@ -18961,132 +19007,132 @@
    "roce": 2.05
   },
   "ATLANTAELE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 21.71,
    "roce": 34.63
   },
   "VEDPOWER": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": -88.44,
    "roce": -28.94
   },
   "SKFINDUS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "CORONA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 24.79,
    "roce": 29.31
   },
   "FRACTAL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 9.17,
    "roce": 12.5
   },
   "AMAGI": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 4.08,
    "roce": 5.16
   },
   "VOGL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 40.18,
    "roce": 28.34
   },
   "LOTUSDEV": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 12.41,
    "roce": 16.69
   },
   "KARAMTARA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "UTLSOLAR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 23.88,
    "roce": 29.63
   },
   "VISL": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 49.39,
    "roce": 40.62
   },
   "SUDEEPPHRM": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 19.57,
    "roce": 24.22
   },
   "EMMVEE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 29.27,
    "roce": 34.8
   },
   "TENNIND": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 50.41,
    "roce": 64.33
   },
   "AEQUS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": -7.62,
    "roce": 111.0
   },
   "ESDS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "SHADOWFAX": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 6.4,
    "roce": 6.72
   },
   "MOLBIO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "TRAVELFOOD": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 30.57,
    "roce": 37.59
   },
   "JNPR": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "RUBICON": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 19.14,
    "roce": 24.33
   },
   "MILKYMIST": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "URBANCO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": -10.95,
    "roce": -5.79
   },
   "GUJENERGY": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 10.95,
    "roce": 11.53
   },
   "LALITHAA": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "DHOOTTRANS": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
@@ -19116,32 +19162,32 @@
    "roce": 25.0
   },
   "531910": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 10.36,
    "roce": 15.51
   },
   "SMT": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "HDFIRE": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "TONBO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "BONFIG": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "ZETWERK": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
@@ -19166,12 +19212,12 @@
    "roce": null
   },
   "TECHNOCRAF": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": null,
    "roce": null
   },
   "CNL": {
-   "fetched": "2026-11-19",
+   "fetched": "2026-12-08",
    "roe": 19.33,
    "roce": 26.35
   },
@@ -19191,7 +19237,7 @@
    "roce": null
   },
   "505504": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 37.28,
    "roce": 32.33
   },
@@ -19216,7 +19262,7 @@
    "roce": null
   },
   "517320": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-08",
    "roe": 132.9,
    "roce": 90.45
   },
@@ -19234,6 +19280,11 @@
    "fetched": "2026-12-02",
    "roe": 21.35,
    "roce": 26.29
+  },
+  "524632": {
+   "fetched": "2026-12-08",
+   "roe": 24.55,
+   "roce": 31.67
   }
  },
  "moats": {
@@ -20766,6 +20817,12 @@
      "Requires deep cultural understanding and engagement expertise to operate effectively in these non-English speaking markets.",
      "This specialization provides an edge over typical IT service providers focused on English-speaking markets."
     ]
+   }
+  },
+  "524632": {
+   "fetched": "2026-12-08",
+   "data": {
+    "found": false
    }
   }
  }
