@@ -1,18 +1,22 @@
 {
- "last_run": "2026-12-09",
+ "last_run": "2026-12-10",
  "rules": "Market cap between Rs 2,000 Cr and Rs 70,000 Cr | ROE above 18% | ROCE above 18% | Operating cash flow positive in the latest year (FY26) | Debt to Equity below 1 | Banks and NBFCs excluded",
  "members": {
+  "WAAREEENER": {
+   "first_seen": "2026-12-10",
+   "name": "Waaree Energies Ltd"
+  },
   "APARINDS": {
    "first_seen": "2026-10-30",
    "name": "Apar Industries Limited"
   },
-  "RADICO": {
-   "first_seen": "2026-10-30",
-   "name": "Radico Khaitan Limited"
-  },
   "CUPID": {
    "first_seen": "2026-10-30",
    "name": "Cupid Limited"
+  },
+  "RADICO": {
+   "first_seen": "2026-10-30",
+   "name": "Radico Khaitan Limited"
   },
   "NMDC": {
    "first_seen": "2026-10-30",
@@ -22,13 +26,13 @@
    "first_seen": "2026-10-30",
    "name": "Abbott India Limited"
   },
-  "SCHAEFFLER": {
-   "first_seen": "2026-10-30",
-   "name": "Schaeffler India Limited"
-  },
   "ANTHEM": {
    "first_seen": "2026-10-30",
    "name": "Anthem Biosciences Ltd."
+  },
+  "SCHAEFFLER": {
+   "first_seen": "2026-10-30",
+   "name": "Schaeffler India Limited"
   },
   "NATIONALUM": {
    "first_seen": "2026-10-30",
@@ -74,6 +78,10 @@
    "first_seen": "2026-10-30",
    "name": "Premier Energies Limited"
   },
+  "ACUTAAS": {
+   "first_seen": "2026-10-30",
+   "name": "Acutaas Chemicals Limited"
+  },
   "IRCTC": {
    "first_seen": "2026-10-30",
    "name": "Indian Railway Catering & Tourism Corporation Limited"
@@ -81,10 +89,6 @@
   "PAGEIND": {
    "first_seen": "2026-10-30",
    "name": "Page Industries Limited"
-  },
-  "ACUTAAS": {
-   "first_seen": "2026-10-30",
-   "name": "Acutaas Chemicals Limited"
   },
   "LALPATHLAB": {
    "first_seen": "2026-10-30",
@@ -94,21 +98,29 @@
    "first_seen": "2026-10-30",
    "name": "Rubicon Research Ltd"
   },
-  "FORCEMOT": {
-   "first_seen": "2026-10-30",
-   "name": "Force Motors Limited"
-  },
   "3MINDIA": {
    "first_seen": "2026-10-30",
    "name": "3M India Limited"
+  },
+  "FORCEMOT": {
+   "first_seen": "2026-10-30",
+   "name": "Force Motors Limited"
   },
   "HEXT": {
    "first_seen": "2026-10-30",
    "name": "Hexaware Technologies Ltd"
   },
+  "SCHNEIDER": {
+   "first_seen": "2026-10-30",
+   "name": "Schneider Electric Infrastructure Limited"
+  },
   "NEULANDLAB": {
    "first_seen": "2026-10-30",
    "name": "Neuland Laboratories Limited"
+  },
+  "IKS": {
+   "first_seen": "2026-10-30",
+   "name": "Inventurus Knowledge Solutions Ltd."
   },
   "GODFRYPHLP": {
    "first_seen": "2026-10-30",
@@ -118,17 +130,13 @@
    "first_seen": "2026-10-30",
    "name": "Motherson Sumi Wiring India Limited"
   },
-  "SCHNEIDER": {
-   "first_seen": "2026-10-30",
-   "name": "Schneider Electric Infrastructure Limited"
-  },
-  "IKS": {
-   "first_seen": "2026-10-30",
-   "name": "Inventurus Knowledge Solutions Ltd."
-  },
   "NETWEB": {
    "first_seen": "2026-10-30",
    "name": "Netweb Technologies India Limited"
+  },
+  "TATAELXSI": {
+   "first_seen": "2026-10-30",
+   "name": "Tata Elxsi Limited"
   },
   "HATSUN": {
    "first_seen": "2026-10-30",
@@ -138,29 +146,25 @@
    "first_seen": "2026-10-30",
    "name": "Gillette India Limited"
   },
-  "TATAELXSI": {
+  "CEMPRO": {
    "first_seen": "2026-10-30",
-   "name": "Tata Elxsi Limited"
+   "name": "Cemindia Projects Limited"
   },
   "PGHH": {
    "first_seen": "2026-10-30",
    "name": "Procter & Gamble Hygiene and Health Care Limited"
   },
-  "CEMPRO": {
-   "first_seen": "2026-10-30",
-   "name": "Cemindia Projects Limited"
-  },
   "TDPOWERSYS": {
    "first_seen": "2026-10-30",
    "name": "TD Power Systems Limited"
   },
-  "GABRIEL": {
-   "first_seen": "2026-10-30",
-   "name": "Gabriel India Limited"
-  },
   "INOXINDIA": {
    "first_seen": "2026-10-30",
    "name": "INOX India Limited"
+  },
+  "GABRIEL": {
+   "first_seen": "2026-10-30",
+   "name": "Gabriel India Limited"
   },
   "IGIL": {
    "first_seen": "2026-10-30",
@@ -186,14 +190,6 @@
    "first_seen": "2026-10-30",
    "name": "Castrol India Limited"
   },
-  "EMMVEE": {
-   "first_seen": "2026-10-30",
-   "name": "Emmvee Photovoltaic Power Ltd"
-  },
-  "EMAMILTD": {
-   "first_seen": "2026-10-30",
-   "name": "Emami Limited"
-  },
   "CHENNPETRO": {
    "first_seen": "2026-10-30",
    "name": "Chennai Petroleum Corporation Limited"
@@ -202,17 +198,29 @@
    "first_seen": "2026-10-30",
    "name": "Computer Age Management Services Limited"
   },
+  "SUDEEPPHRM": {
+   "first_seen": "2026-10-30",
+   "name": "Sudeep Pharma Ltd"
+  },
+  "EMMVEE": {
+   "first_seen": "2026-10-30",
+   "name": "Emmvee Photovoltaic Power Ltd"
+  },
   "ELGIEQUIP": {
    "first_seen": "2026-10-30",
    "name": "Elgi Equipments Limited"
+  },
+  "EMAMILTD": {
+   "first_seen": "2026-10-30",
+   "name": "Emami Limited"
   },
   "ENGINERSIN": {
    "first_seen": "2026-10-30",
    "name": "Engineers India Limited"
   },
-  "SUDEEPPHRM": {
+  "CORONA": {
    "first_seen": "2026-10-30",
-   "name": "Sudeep Pharma Ltd"
+   "name": "Corona Remedies Ltd"
   },
   "ACE": {
    "first_seen": "2026-10-30",
@@ -222,25 +230,21 @@
    "first_seen": "2026-10-30",
    "name": "Shaily Engineering Plastics Limited"
   },
-  "ASTRAZEN": {
-   "first_seen": "2026-10-30",
-   "name": "AstraZeneca Pharma India Limited"
-  },
   "SEDEMAC": {
    "first_seen": "2026-10-30",
    "name": "Sedemac Mechatronics Ltd"
   },
-  "PRIVISCL": {
+  "ASTRAZEN": {
    "first_seen": "2026-10-30",
-   "name": "Privi Speciality Chemicals Limited"
-  },
-  "CORONA": {
-   "first_seen": "2026-10-30",
-   "name": "Corona Remedies Ltd"
+   "name": "AstraZeneca Pharma India Limited"
   },
   "SHREEJISPG": {
    "first_seen": "2026-10-30",
    "name": "Shreeji Shipping Global Ltd."
+  },
+  "PRIVISCL": {
+   "first_seen": "2026-10-30",
+   "name": "Privi Speciality Chemicals Limited"
   },
   "ECLERX": {
    "first_seen": "2026-10-30",
@@ -254,41 +258,45 @@
    "first_seen": "2026-10-30",
    "name": "Travel Food Services Ltd"
   },
-  "TRITURBINE": {
-   "first_seen": "2026-10-30",
-   "name": "Triveni Turbine Limited"
-  },
   "CMPDI": {
    "first_seen": "2026-10-30",
    "name": "Central Mine Planning & Design Institute Ltd"
   },
-  "QPOWER": {
+  "TRITURBINE": {
    "first_seen": "2026-10-30",
-   "name": "Quality Power Electrical Equipments Ltd"
-  },
-  "PGIL": {
-   "first_seen": "2026-10-30",
-   "name": "Pearl Global Industries Limited"
-  },
-  "DOMS": {
-   "first_seen": "2026-10-30",
-   "name": "Doms Industries Limited"
+   "name": "Triveni Turbine Limited"
   },
   "CHAMBLFERT": {
    "first_seen": "2026-10-30",
    "name": "Chambal Fertilisers and Chemicals Limited"
   },
-  "ASKAUTOLTD": {
+  "PGIL": {
    "first_seen": "2026-10-30",
-   "name": "ASK Automotive Limited"
+   "name": "Pearl Global Industries Limited"
+  },
+  "QPOWER": {
+   "first_seen": "2026-10-30",
+   "name": "Quality Power Electrical Equipments Ltd"
+  },
+  "DOMS": {
+   "first_seen": "2026-10-30",
+   "name": "Doms Industries Limited"
   },
   "INGERRAND": {
    "first_seen": "2026-10-30",
    "name": "Ingersoll-Rand (India) Limited"
   },
+  "ASKAUTOLTD": {
+   "first_seen": "2026-10-30",
+   "name": "ASK Automotive Limited"
+  },
   "MANYAVAR": {
    "first_seen": "2026-10-30",
    "name": "Vedant Fashions Limited"
+  },
+  "526433": {
+   "first_seen": "2026-12-09",
+   "name": "Asm Technologies Ltd"
   },
   "THANGAMAYL": {
    "first_seen": "2026-10-30",
@@ -306,9 +314,9 @@
    "first_seen": "2026-10-30",
    "name": "Atlanta Electricals Ltd"
   },
-  "526433": {
-   "first_seen": "2026-12-09",
-   "name": "Asm Technologies Ltd"
+  "AVANTIFEED": {
+   "first_seen": "2026-10-30",
+   "name": "Avanti Feeds Limited"
   },
   "TIPSMUSIC": {
    "first_seen": "2026-10-30",
@@ -318,29 +326,25 @@
    "first_seen": "2026-10-30",
    "name": "Banco Products (India) Limited"
   },
-  "AVANTIFEED": {
-   "first_seen": "2026-10-30",
-   "name": "Avanti Feeds Limited"
-  },
   "KOVAI": {
    "first_seen": "2026-10-30",
    "name": "Kovai Medical Center and Hospital Limited"
-  },
-  "RPEL": {
-   "first_seen": "2026-10-30",
-   "name": "Raghav Productivity Enhancers Ltd."
   },
   "BLS": {
    "first_seen": "2026-10-30",
    "name": "BLS International Services Limited"
   },
-  "BLUEJET": {
+  "RPEL": {
    "first_seen": "2026-10-30",
-   "name": "Blue Jet Healthcare Limited"
+   "name": "Raghav Productivity Enhancers Ltd."
   },
   "PGHL": {
    "first_seen": "2026-10-30",
    "name": "Procter & Gamble Health Limited"
+  },
+  "BLUEJET": {
+   "first_seen": "2026-10-30",
+   "name": "Blue Jet Healthcare Limited"
   },
   "ASMTEC": {
    "first_seen": "2026-11-12",
@@ -350,14 +354,6 @@
    "first_seen": "2026-10-30",
    "name": "Tanla Platforms Limited"
   },
-  "THYROCARE": {
-   "first_seen": "2026-10-30",
-   "name": "Thyrocare Technologies Limited"
-  },
-  "KIRLPNU": {
-   "first_seen": "2026-10-30",
-   "name": "Kirloskar Pneumatic Company Limited"
-  },
   "SANOFICONR": {
    "first_seen": "2026-10-30",
    "name": "Sanofi Consumer Healthcare India Ltd."
@@ -365,6 +361,18 @@
   "GPPL": {
    "first_seen": "2026-10-30",
    "name": "Gujarat Pipavav Port Limited"
+  },
+  "506854": {
+   "first_seen": "2026-12-01",
+   "name": "Tanfac Industries Ltd"
+  },
+  "KIRLPNU": {
+   "first_seen": "2026-10-30",
+   "name": "Kirloskar Pneumatic Company Limited"
+  },
+  "THYROCARE": {
+   "first_seen": "2026-10-30",
+   "name": "Thyrocare Technologies Limited"
   },
   "ESABINDIA": {
    "first_seen": "2026-10-30",
@@ -378,25 +386,21 @@
    "first_seen": "2026-10-30",
    "name": "The Sandur Manganese & Iron Ores Limited"
   },
-  "506854": {
-   "first_seen": "2026-12-01",
-   "name": "Tanfac Industries Ltd"
+  "KENNAMET": {
+   "first_seen": "2026-10-30",
+   "name": "Kennametal India Limited"
   },
   "PRICOLLTD": {
    "first_seen": "2026-10-30",
    "name": "Pricol Limited"
   },
-  "KENNAMET": {
+  "WAAREERTL": {
    "first_seen": "2026-10-30",
-   "name": "Kennametal India Limited"
+   "name": "Waaree Renewable Technologies Ltd."
   },
   "SANOFI": {
    "first_seen": "2026-10-30",
    "name": "Sanofi India Limited"
-  },
-  "WAAREERTL": {
-   "first_seen": "2026-10-30",
-   "name": "Waaree Renewable Technologies Ltd."
   },
   "JYOTHYLAB": {
    "first_seen": "2026-10-30",
@@ -406,21 +410,17 @@
    "first_seen": "2026-10-30",
    "name": "Precision Wires India Limited"
   },
-  "SMLMAH": {
-   "first_seen": "2026-10-30",
-   "name": "SML Mahindra Limited"
-  },
   "SBCL": {
    "first_seen": "2026-10-30",
    "name": "Shivalik Bimetal Controls Limited"
   },
+  "SMLMAH": {
+   "first_seen": "2026-10-30",
+   "name": "SML Mahindra Limited"
+  },
   "SKFINDIA": {
    "first_seen": "2026-10-30",
    "name": "SKF India Limited"
-  },
-  "SHARDAMOTR": {
-   "first_seen": "2026-10-30",
-   "name": "Sharda Motor Industries Limited"
   },
   "SJS": {
    "first_seen": "2026-10-30",
@@ -430,17 +430,21 @@
    "first_seen": "2026-10-30",
    "name": "Sonata Software Limited"
   },
+  "SHARDAMOTR": {
+   "first_seen": "2026-10-30",
+   "name": "Sharda Motor Industries Limited"
+  },
   "SHARDACROP": {
    "first_seen": "2026-10-30",
    "name": "Sharda Cropchem Limited"
   },
-  "REDTAPE": {
-   "first_seen": "2026-10-30",
-   "name": "Redtape Limited"
-  },
   "GOKULAGRO": {
    "first_seen": "2026-10-30",
    "name": "Gokul Agro Resources Limited"
+  },
+  "REDTAPE": {
+   "first_seen": "2026-10-30",
+   "name": "Redtape Limited"
   },
   "STYLAMIND": {
    "first_seen": "2026-10-30",
@@ -470,21 +474,21 @@
    "first_seen": "2026-10-30",
    "name": "Jamna Auto Industries Limited"
   },
-  "MSTCLTD": {
-   "first_seen": "2026-10-30",
-   "name": "MSTC Limited"
+  "KPL": {
+   "first_seen": "2026-11-17",
+   "name": "Kwality Pharmaceuticals Ltd"
   },
   "524632": {
    "first_seen": "2026-12-08",
    "name": "Shukra Pharmaceuticals Ltd"
   },
+  "MSTCLTD": {
+   "first_seen": "2026-10-30",
+   "name": "MSTC Limited"
+  },
   "HAWKINCOOK": {
    "first_seen": "2026-11-24",
    "name": "Hawkins Cookers Ltd"
-  },
-  "KPL": {
-   "first_seen": "2026-11-17",
-   "name": "Kwality Pharmaceuticals Ltd"
   },
   "RPGLIFE": {
    "first_seen": "2026-10-30",
@@ -510,13 +514,13 @@
    "first_seen": "2026-10-30",
    "name": "GE Power India Limited"
   },
-  "MPSLTD": {
-   "first_seen": "2026-10-30",
-   "name": "MPS Limited"
-  },
   "VMARCIND": {
    "first_seen": "2026-10-30",
    "name": "V-Marc India Ltd."
+  },
+  "MPSLTD": {
+   "first_seen": "2026-10-30",
+   "name": "MPS Limited"
   },
   "SHUKRAPHAR": {
    "first_seen": "2026-10-30",
@@ -526,45 +530,49 @@
    "first_seen": "2026-10-30",
    "name": "Steelcast Limited"
   },
-  "CARRARO": {
-   "first_seen": "2026-10-30",
-   "name": "Carraro India Ltd."
-  },
   "WEBELSOLAR": {
    "first_seen": "2026-10-30",
    "name": "Websol Energy System Limited"
+  },
+  "CARRARO": {
+   "first_seen": "2026-10-30",
+   "name": "Carraro India Ltd."
   },
   "UNIPARTS": {
    "first_seen": "2026-10-30",
    "name": "Uniparts India Limited"
   },
-  "INDRAMEDCO": {
-   "first_seen": "2026-10-30",
-   "name": "Indraprastha Medical Corporation Limited"
-  },
   "VSTIND": {
    "first_seen": "2026-10-30",
    "name": "VST Industries Limited"
+  },
+  "INDRAMEDCO": {
+   "first_seen": "2026-10-30",
+   "name": "Indraprastha Medical Corporation Limited"
   },
   "524520": {
    "first_seen": "2026-10-30",
    "name": "Kmc Speciality Hospitals India Ltd"
   },
-  "MARSONS": {
-   "first_seen": "2026-10-30",
-   "name": "Marsons Ltd"
-  },
   "KMCSHIL": {
    "first_seen": "2026-10-30",
    "name": "K M C Speciality Hospitals (India) Ltd"
   },
-  "MODINSU": {
-   "first_seen": "2026-11-24",
-   "name": "Modern Insulators Limited"
+  "MARSONS": {
+   "first_seen": "2026-10-30",
+   "name": "Marsons Ltd"
+  },
+  "CRIZAC": {
+   "first_seen": "2026-10-30",
+   "name": "Crizac Ltd."
   },
   "JUBLCPL": {
    "first_seen": "2026-10-30",
    "name": "Jubilant Agri and Consumer Products Ltd."
+  },
+  "MODINSU": {
+   "first_seen": "2026-11-24",
+   "name": "Modern Insulators Limited"
   },
   "MACPOWER": {
    "first_seen": "2026-11-03",
@@ -573,10 +581,6 @@
   "544037": {
    "first_seen": "2026-10-30",
    "name": "Amic Forging Ltd"
-  },
-  "CRIZAC": {
-   "first_seen": "2026-10-30",
-   "name": "Crizac Ltd."
   },
   "INDOTECH": {
    "first_seen": "2026-10-30",
@@ -594,17 +598,12 @@
    "first_seen": "2026-12-02",
    "name": "Krishna Defence & Allied Industries Ltd."
   },
-  "MENONBE": {
-   "first_seen": "2026-12-09",
-   "name": "Menon Bearings Limited"
-  },
   "EUROPRATIK": {
    "first_seen": "2026-12-09",
    "name": "Euro Pratik Sales Ltd"
   }
  },
  "missing_members": [
-  "INDOMIM",
   "DHOOTTRANS",
   "ZETWERK",
   "MILKYMIST",
@@ -613,47 +612,47 @@
   "BONFIG",
   "JNPR",
   "SKFINDUS",
-  "EDELALTS",
   "ESDS",
+  "EDELALTS",
   "KARAMTARA",
+  "HEGRAPHITE",
   "SYMBIOTEC",
   "SAFARIND",
-  "SHIPROCKET",
   "TONBO",
+  "SHIPROCKET",
   "KANOHAR",
   "CORDELIA",
   "LEAPIND",
   "RENTOMOJO",
   "HDFIRE",
   "KUSUMGAR",
-  "TRIVENIPT",
   "SMT",
-  "ELEVATE",
+  "TRIVENIPT",
   "LCL",
+  "ELEVATE",
   "HEROMOTORS",
   "SSRETAIL",
   "PRASOLCHEM",
   "TEMPSENS",
-  "SFCTECH",
-  "STEAMHOUSE",
-  "AONESTEELS",
   "PERNIASPOP",
-  "ORIENTCABL",
+  "STEAMHOUSE",
+  "SFCTECH",
+  "AONESTEELS",
   "544310",
-  "FUSIONCX",
+  "ORIENTCABL",
   "RUNWALENTR",
+  "FUSIONCX",
   "CMLL",
   "LCCPROJECT",
   "GSPLTRANS",
   "VARMORA",
   "LASERPOWER",
   "544563",
-  "LUMINO",
   "539984",
+  "LUMINO",
   "KNACK",
-  "GLASSWALL",
-  "TECHNOCRAF",
   "544844",
-  "MVELECTRO"
+  "TECHNOCRAF",
+  "GLASSWALL"
  ]
 }
