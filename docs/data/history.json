@@ -591,5 +591,17 @@
   "added": [],
   "removed": [],
   "baseline": false
+ },
+ {
+  "date": "2026-12-12",
+  "count": 151,
+  "added": [
+   {
+    "symbol": "BUILDPRO",
+    "name": "Shankara Buildpro Ltd"
+   }
+  ],
+  "removed": [],
+  "baseline": false
  }
 ]

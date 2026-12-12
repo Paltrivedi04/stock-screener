@@ -13764,7 +13764,7 @@
    "v": 2
   },
   "BUILDPRO": {
-   "fetched": "2026-11-27",
+   "fetched": "2026-12-12",
    "profit": [
     {
      "fy": "FY26",
@@ -18189,7 +18189,7 @@
    }
   },
   "BUILDPRO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-12",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18681,7 +18681,7 @@
    "roce": 23.9
   },
   "BUILDPRO": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-12",
    "roe": 23.41,
    "roce": 39.57
   },
@@ -19236,7 +19236,7 @@
    "roce": 32.33
   },
   "STLNETWORK": {
-   "fetched": "2026-11-28",
+   "fetched": "2026-12-12",
    "roe": -12.38,
    "roce": 47.0
   },
@@ -19282,6 +19282,11 @@
   },
   "HEGRAPHITE": {
    "fetched": "2026-12-10",
+   "roe": null,
+   "roce": null
+  },
+  "SWARA": {
+   "fetched": "2026-12-12",
    "roe": null,
    "roce": null
   }
