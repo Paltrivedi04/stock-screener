@@ -14374,7 +14374,7 @@
    "v": 2
   },
   "506854": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "profit": [
     {
      "fy": "FY26",
@@ -15303,7 +15303,7 @@
    "v": 2
   },
   "SHILCTECH": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "profit": [
     {
      "fy": "FY26",
@@ -15402,7 +15402,7 @@
    "v": 2
   },
   "MACPOWER": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "profit": [
     {
      "fy": "FY26",
@@ -16046,7 +16046,7 @@
    "v": 2
   },
   "KPL": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "profit": [
     {
      "fy": "FY26",
@@ -18259,7 +18259,7 @@
    }
   },
   "506854": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -18420,7 +18420,7 @@
    }
   },
   "SHILCTECH": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18433,7 +18433,7 @@
    }
   },
   "MACPOWER": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18484,7 +18484,7 @@
    }
   },
   "KPL": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18686,7 +18686,7 @@
    "roce": 39.57
   },
   "519477": {
-   "fetched": "2026-11-24",
+   "fetched": "2026-12-15",
    "roe": 10.34,
    "roce": 13.23
   },
@@ -18936,7 +18936,7 @@
    "roce": null
   },
   "506854": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "roe": 18.8,
    "roce": 25.38
   },
@@ -19186,7 +19186,7 @@
    "roce": null
   },
   "ICICILIFE": {
-   "fetched": "2026-10-26",
+   "fetched": "2026-12-15",
    "roe": null,
    "roce": null
   },
@@ -19201,7 +19201,7 @@
    "roce": null
   },
   "544844": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "roe": null,
    "roce": null
   },
@@ -19251,7 +19251,7 @@
    "roce": null
   },
   "539984": {
-   "fetched": "2026-12-01",
+   "fetched": "2026-12-15",
    "roe": null,
    "roce": null
   },
@@ -19287,6 +19287,26 @@
   },
   "SWARA": {
    "fetched": "2026-12-12",
+   "roe": null,
+   "roce": null
+  },
+  "STUDDS": {
+   "fetched": "2026-12-15",
+   "roe": 15.8,
+   "roce": 20.21
+  },
+  "TMCINDIA": {
+   "fetched": "2026-12-15",
+   "roe": null,
+   "roce": null
+  },
+  "INTEGRIS": {
+   "fetched": "2026-12-15",
+   "roe": null,
+   "roce": null
+  },
+  "ENCUBE": {
+   "fetched": "2026-12-15",
    "roe": null,
    "roce": null
   }
