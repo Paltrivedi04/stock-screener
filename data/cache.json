@@ -16541,7 +16541,7 @@
    "v": 2
   },
   "KRISHNADEF": {
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-16",
    "profit": [
     {
      "fy": "FY26",
@@ -18509,7 +18509,7 @@
    }
   },
   "KRISHNADEF": {
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-16",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18566,7 +18566,7 @@
    "roce": 17.82
   },
   "GLASSWALL": {
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-16",
    "roe": null,
    "roce": null
   },
@@ -19271,7 +19271,7 @@
    "roce": null
   },
   "KRISHNADEF": {
-   "fetched": "2026-12-02",
+   "fetched": "2026-12-16",
    "roe": 21.35,
    "roce": 26.29
   },
