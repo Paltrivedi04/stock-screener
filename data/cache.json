@@ -15001,7 +15001,7 @@
    "v": 2
   },
   "WAAREEENER": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "profit": [
     {
      "fy": "FY26",
@@ -15501,7 +15501,7 @@
    "v": 2
   },
   "TIMEX": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "profit": [
     {
      "fy": "FY26",
@@ -16145,7 +16145,7 @@
    "v": 2
   },
   "CFF": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "profit": [
     {
      "fy": "FY26",
@@ -16596,7 +16596,7 @@
    "v": 2
   },
   "NINSYS": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "profit": [
     {
      "fy": "FY26",
@@ -18388,7 +18388,7 @@
    }
   },
   "WAAREEENER": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18446,7 +18446,7 @@
    }
   },
   "TIMEX": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "data": {
     "found": false
    }
@@ -18522,7 +18522,7 @@
    }
   },
   "NINSYS": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "data": {
     "found": false
    }
@@ -19216,12 +19216,12 @@
    "roce": 26.35
   },
   "514318": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "roe": 5.27,
    "roce": 6.34
   },
   "EDELALTS": {
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-17",
    "roe": null,
    "roce": null
   },
