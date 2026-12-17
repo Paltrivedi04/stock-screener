@@ -631,9 +631,15 @@
  },
  {
   "date": "2026-12-17",
-  "count": 151,
+  "count": 150,
   "added": [],
-  "removed": [],
+  "removed": [
+   {
+    "symbol": "EUROPRATIK",
+    "name": "Euro Pratik Sales Ltd",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   }
+  ],
   "baseline": false
  }
 ]
