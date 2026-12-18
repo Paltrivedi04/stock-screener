@@ -641,5 +641,17 @@
    }
   ],
   "baseline": false
+ },
+ {
+  "date": "2026-12-18",
+  "count": 151,
+  "added": [
+   {
+    "symbol": "EUROPRATIK",
+    "name": "Euro Pratik Sales Ltd"
+   }
+  ],
+  "removed": [],
+  "baseline": false
  }
 ]
