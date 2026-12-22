@@ -13297,7 +13297,7 @@
    "v": 2
   },
   "EUROPRATIK": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "profit": [
     {
      "fy": "FY26",
@@ -14506,7 +14506,7 @@
    "v": 2
   },
   "526433": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "profit": [
     {
      "fy": "FY26",
@@ -15947,7 +15947,7 @@
    "v": 2
   },
   "MENONBE": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "profit": [
     {
      "fy": "FY26",
@@ -18172,7 +18172,7 @@
    }
   },
   "EUROPRATIK": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18286,7 +18286,7 @@
    }
   },
   "526433": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "data": {
     "found": false
    }
@@ -18485,7 +18485,7 @@
    }
   },
   "MENONBE": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18605,7 +18605,7 @@
    "roce": null
   },
   "EUROPRATIK": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "roe": 24.87,
    "roce": 32.11
   },
@@ -18970,7 +18970,7 @@
    "roce": 35.47
   },
   "526433": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "roe": 19.79,
    "roce": 24.12
   },
@@ -19205,7 +19205,7 @@
    "roce": null
   },
   "FUSIONCX": {
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-23",
    "roe": null,
    "roce": null
   },
@@ -19341,6 +19341,16 @@
   },
   "SMLMAH-RE": {
    "fetched": "2026-12-22",
+   "roe": null,
+   "roce": null
+  },
+  "LALBABA": {
+   "fetched": "2026-12-23",
+   "roe": null,
+   "roce": null
+  },
+  "ATOMBERG": {
+   "fetched": "2026-12-23",
    "roe": null,
    "roce": null
   }

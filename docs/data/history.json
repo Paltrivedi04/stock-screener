@@ -660,5 +660,23 @@
   "added": [],
   "removed": [],
   "baseline": false
+ },
+ {
+  "date": "2026-12-23",
+  "count": 149,
+  "added": [],
+  "removed": [
+   {
+    "symbol": "506854",
+    "name": "Tanfac Industries Ltd",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   },
+   {
+    "symbol": "SHUKRAPHAR",
+    "name": "Shukra Pharmaceuticals Ltd",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   }
+  ],
+  "baseline": false
  }
 ]
