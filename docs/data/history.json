@@ -703,5 +703,17 @@
   "added": [],
   "removed": [],
   "baseline": false
+ },
+ {
+  "date": "2026-12-26",
+  "count": 150,
+  "added": [
+   {
+    "symbol": "526775",
+    "name": "Valiant Communications Ltd"
+   }
+  ],
+  "removed": [],
+  "baseline": false
  }
 ]

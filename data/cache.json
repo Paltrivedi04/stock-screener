@@ -16891,6 +16891,105 @@
     }
    ],
    "v": 2
+  },
+  "526775": {
+   "fetched": "2026-12-26",
+   "profit": [
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "net_profit": 241800000.0,
+     "revenue": 848700000.0
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-03-31",
+     "net_profit": 96127000.0,
+     "revenue": 508511000.0
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-03-31",
+     "net_profit": 62043000.0,
+     "revenue": 463313000.0
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-03-31",
+     "net_profit": 16812000.0,
+     "revenue": 315017000.0
+    }
+   ],
+   "ocf": [
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "ocf": 324500000.0
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-03-31",
+     "ocf": 7850000.0
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-03-31",
+     "ocf": 30767000.0
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-03-31",
+     "ocf": 30782000.0
+    }
+   ],
+   "de": 0.022374145431945307,
+   "years": [
+    {
+     "end": "2026-03-31",
+     "fy": "FY26",
+     "revenue": 848700000.0,
+     "ebitda": 302200000.0,
+     "ebit": 273400000.0,
+     "net_profit": 241800000.0,
+     "equity": 965400000.0,
+     "debt": 21600000.0,
+     "ocf": 324500000.0
+    },
+    {
+     "end": "2025-03-31",
+     "fy": "FY25",
+     "revenue": 508511000.0,
+     "ebitda": 137796000.0,
+     "ebit": 111582000.0,
+     "net_profit": 96127000.0,
+     "equity": 615928000.0,
+     "debt": 16011000.0,
+     "ocf": 7850000.0
+    },
+    {
+     "end": "2024-03-31",
+     "fy": "FY24",
+     "revenue": 463313000.0,
+     "ebitda": 102765000.0,
+     "ebit": 80129000.0,
+     "net_profit": 62043000.0,
+     "equity": 518826000.0,
+     "debt": 17657000.0,
+     "ocf": 30767000.0
+    },
+    {
+     "end": "2023-03-31",
+     "fy": "FY23",
+     "revenue": 315017000.0,
+     "ebitda": 42819000.0,
+     "ebit": 21643000.0,
+     "net_profit": 16812000.0,
+     "equity": 329840000.0,
+     "debt": 16733000.0,
+     "ocf": 30782000.0
+    }
+   ],
+   "v": 2
   }
  },
  "concalls": {
@@ -18717,6 +18816,12 @@
    "data": {
     "found": false
    }
+  },
+  "526775": {
+   "fetched": "2026-12-26",
+   "data": {
+    "found": false
+   }
   }
  },
  "fundamentals": {
@@ -19421,7 +19526,7 @@
    "roce": 32.33
   },
   "STLNETWORK": {
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-26",
    "roe": -12.38,
    "roce": 47.0
   },
@@ -19471,7 +19576,7 @@
    "roce": null
   },
   "SWARA": {
-   "fetched": "2026-12-12",
+   "fetched": "2026-12-26",
    "roe": null,
    "roce": null
   },
@@ -19529,6 +19634,21 @@
    "fetched": "2026-12-25",
    "roe": null,
    "roce": null
+  },
+  "517423": {
+   "fetched": "2026-12-26",
+   "roe": -17.45,
+   "roce": -17.33
+  },
+  "507984": {
+   "fetched": "2026-12-26",
+   "roe": null,
+   "roce": null
+  },
+  "526775": {
+   "fetched": "2026-12-26",
+   "roe": 25.06,
+   "roce": 32.81
   }
  },
  "moats": {
@@ -21073,6 +21193,18 @@
    "fetched": "2026-12-24",
    "data": {
     "found": false
+   }
+  },
+  "526775": {
+   "fetched": "2026-12-26",
+   "data": {
+    "found": true,
+    "summary": "Specialized products for critical infrastructure, regulatory support, and extensive installed base.",
+    "points": [
+     "Valiant's focus on specialized, high-reliability communication and cybersecurity hardware for critical infrastructure (power utilities, defense, data centers) creates high switching costs due to the mission-critical nature of these applications.",
+     "The company benefits from \"Made-in-India\" government policies, including NavIC integration for national security resilience and its Phasor Measurement Unit (PMU) acting as an import substitute, which are supported by government mandates for indigenous procurement.",
+     "An extensive global installed base, with equipment in over 110 countries and 6000+ power substations, demonstrates proven product reliability and deep customer relationships, which are difficult for new entrants to replicate."
+    ]
    }
   }
  }
