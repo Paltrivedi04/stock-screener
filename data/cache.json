@@ -15303,7 +15303,7 @@
    "v": 2
   },
   "SHILCTECH": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "profit": [
     {
      "fy": "FY26",
@@ -15402,7 +15402,7 @@
    "v": 2
   },
   "MACPOWER": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "profit": [
     {
      "fy": "FY26",
@@ -16046,7 +16046,7 @@
    "v": 2
   },
   "KPL": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "profit": [
     {
      "fy": "FY26",
@@ -18698,7 +18698,7 @@
    }
   },
   "SHILCTECH": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18711,7 +18711,7 @@
    }
   },
   "MACPOWER": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18762,7 +18762,7 @@
    }
   },
   "KPL": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -19476,7 +19476,7 @@
    "roce": null
   },
   "ICICILIFE": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "roe": null,
    "roce": null
   },
@@ -19491,7 +19491,7 @@
    "roce": null
   },
   "544844": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "roe": null,
    "roce": null
   },
@@ -19541,7 +19541,7 @@
    "roce": null
   },
   "539984": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "roe": null,
    "roce": null
   },
@@ -19586,17 +19586,17 @@
    "roce": 20.21
   },
   "TMCINDIA": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "roe": null,
    "roce": null
   },
   "INTEGRIS": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "roe": null,
    "roce": null
   },
   "ENCUBE": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-29",
    "roe": null,
    "roce": null
   },
@@ -19649,6 +19649,11 @@
    "fetched": "2026-12-26",
    "roe": 25.06,
    "roce": 32.81
+  },
+  "CARLINDIA": {
+   "fetched": "2026-12-29",
+   "roe": null,
+   "roce": null
   }
  },
  "moats": {
