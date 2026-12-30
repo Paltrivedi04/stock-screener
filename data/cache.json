@@ -14374,7 +14374,7 @@
    "v": 2
   },
   "506854": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-31",
    "profit": [
     {
      "fy": "FY26",
@@ -15001,7 +15001,7 @@
    "v": 2
   },
   "WAAREEENER": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "profit": [
     {
      "fy": "FY26",
@@ -15100,7 +15100,7 @@
    "v": 2
   },
   "DIXON": {
-   "fetched": "2026-10-26",
+   "fetched": "2026-12-31",
    "profit": [
     {
      "fy": "FY26",
@@ -15149,7 +15149,54 @@
      "ocf": 7257500000.0
     }
    ],
-   "de": 0.21259143792484825
+   "de": 0.21259143792484825,
+   "years": [
+    {
+     "end": "2026-03-31",
+     "fy": "FY26",
+     "revenue": 488728000000.0,
+     "ebitda": 26010100000.0,
+     "ebit": 22080300000.0,
+     "net_profit": 14386400000.0,
+     "equity": 46766700000.0,
+     "debt": 9942200000.0,
+     "ocf": 16869400000.0
+    },
+    {
+     "end": "2025-03-31",
+     "fy": "FY25",
+     "revenue": 388601000000.0,
+     "ebitda": 15076800000.0,
+     "ebit": 12266600000.0,
+     "net_profit": 10955400000.0,
+     "equity": 30102000000.0,
+     "debt": 6709600000.0,
+     "ocf": 11497500000.0
+    },
+    {
+     "end": "2024-03-31",
+     "fy": "FY24",
+     "revenue": 176909000000.0,
+     "ebitda": 6988100000.0,
+     "ebit": 5369300000.0,
+     "net_profit": 3677500000.0,
+     "equity": 16948500000.0,
+     "debt": 4889800000.0,
+     "ocf": 5843100000.0
+    },
+    {
+     "end": "2023-03-31",
+     "fy": "FY23",
+     "revenue": 121920100000.0,
+     "ebitda": 5181700000.0,
+     "ebit": 4035400000.0,
+     "net_profit": 2555200000.0,
+     "equity": 12849100000.0,
+     "debt": 4530900000.0,
+     "ocf": 7257500000.0
+    }
+   ],
+   "v": 2
   },
   "MAZDOCK": {
    "fetched": "2026-10-29",
@@ -15501,7 +15548,7 @@
    "v": 2
   },
   "TIMEX": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "profit": [
     {
      "fy": "FY26",
@@ -16145,7 +16192,7 @@
    "v": 2
   },
   "CFF": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "profit": [
     {
      "fy": "FY26",
@@ -16596,7 +16643,7 @@
    "v": 2
   },
   "NINSYS": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "profit": [
     {
      "fy": "FY26",
@@ -18537,7 +18584,7 @@
    }
   },
   "506854": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-31",
    "data": {
     "found": true,
     "quarter": "Q4",
@@ -18666,7 +18713,7 @@
    }
   },
   "WAAREEENER": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "data": {
     "found": true,
     "quarter": "Q2",
@@ -18679,15 +18726,15 @@
    }
   },
   "DIXON": {
-   "fetched": "2026-10-26",
+   "fetched": "2026-12-31",
    "data": {
     "found": true,
-    "quarter": "Q1",
+    "quarter": "Q2",
     "fiscal_year": "FY27",
-    "call_period_end": "2026-06-30",
-    "transcript_url": "https://nsearchives.nseindia.com/corporate/DIXON_05082026183904_EarningCallTranscriptQ1Intimation05082026F.pdf",
-    "takeaway": "The single most important signal from this call is Dixon's deliberate pivot from a volume-led, incentive-dependent EMS model toward a structurally deeper, export-oriented, and backward-integrated manufacturing platform — and the near-term earnings cost of executing that pivot. Q1 FY27 margins were visibly compressed by the simultaneous expiry of Mobile PLI 1, memory-driven input cost inflation, and the pre-revenue phase of major capital investments (display facility, Inventec JV, Q Tech expansion). Management was explicit that margin recovery is a FY28 story, not FY27.",
-    "tone": "-  Confident, with selective candour on near-term headwinds.",
+    "call_period_end": "2026-09-30",
+    "transcript_url": "https://nsearchives.nseindia.com/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf",
+    "takeaway": "The central signal is that Dixon’s next growth phase is increasingly volume- and localisation-led, but Q2 revenue growth itself was materially inflated by memory-cost pass-through rather than stronger mobile production. Management said selling prices rose approximately 35-40%, while mobile volumes remained broadly stable despite industry weakness. The more important forward drivers are Motorola exports, Transsion exports, the newly added Indian brand, Vivo integration and rapid IT hardware scaling. FY27 mobile volumes excluding Vivo are targeted at 33-34 million units, while total FY28 volumes including Vivo could reach approximately 55-60 million units.",
+    "tone": "-  Mixed, with a confident medium-term stance and caution on near-term margins. Management was emphatic about volume growth, localisation and new categories, bu",
     "stale": false
    }
   },
@@ -18724,7 +18771,7 @@
    }
   },
   "TIMEX": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "data": {
     "found": false
    }
@@ -18800,7 +18847,7 @@
    }
   },
   "NINSYS": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "data": {
     "found": false
    }
@@ -18976,7 +19023,7 @@
    "roce": 39.57
   },
   "519477": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-31",
    "roe": 10.34,
    "roce": 13.23
   },
@@ -19226,7 +19273,7 @@
    "roce": null
   },
   "506854": {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-31",
    "roe": 18.8,
    "roce": 25.38
   },
@@ -19506,12 +19553,12 @@
    "roce": 26.35
   },
   "514318": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "roe": 5.27,
    "roce": 6.34
   },
   "EDELALTS": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "roe": null,
    "roce": null
   },
@@ -19601,7 +19648,7 @@
    "roce": null
   },
   "TRAVELPLUS": {
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-31",
    "roe": null,
    "roce": null
   },

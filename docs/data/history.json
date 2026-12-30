@@ -735,5 +735,21 @@
   "added": [],
   "removed": [],
   "baseline": false
+ },
+ {
+  "date": "2026-12-31",
+  "count": 151,
+  "added": [
+   {
+    "symbol": "DIXON",
+    "name": "Dixon Technologies (India) Limited"
+   },
+   {
+    "symbol": "506854",
+    "name": "Tanfac Industries Ltd"
+   }
+  ],
+  "removed": [],
+  "baseline": false
  }
 ]
