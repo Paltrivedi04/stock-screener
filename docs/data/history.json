@@ -758,5 +758,28 @@
   "added": [],
   "removed": [],
   "baseline": false
+ },
+ {
+  "date": "2027-01-02",
+  "count": 148,
+  "added": [],
+  "removed": [
+   {
+    "symbol": "DIXON",
+    "name": "Dixon Technologies (India) Limited",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   },
+   {
+    "symbol": "EUROPRATIK",
+    "name": "Euro Pratik Sales Ltd",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   },
+   {
+    "symbol": "MENONBE",
+    "name": "Menon Bearings Limited",
+    "reason": "No longer passes the main screen (market cap, ROE or ROCE)"
+   }
+  ],
+  "baseline": false
  }
 ]
